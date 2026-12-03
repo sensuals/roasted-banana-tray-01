@@ -10,14 +10,16 @@ moist crumb, an even rise and a banana flavour that comes through.
 
 Design choices, each tied to a beginner checkpoint:
 
-- Bananas roast unpeeled until black, then the flesh and juices are
-  weighed to 454g, so the pound is exact after roasting.
+- Bananas roast unpeeled until black (700g whole, 6-7 fruit), then the
+  flesh and juices are weighed to 454g, so the pound is exact after
+  roasting and the shopping amount is unambiguous.
 - A 9x13in tray at 165C/325F bakes the 2.27kg batter evenly; the pan is
   filled two-thirds and rotated at 40 minutes.
 - Doneness is five signs at once: deep gold, edges pulling away, a
   springy top, moist crumbs with no wet batter, and a centre of
   93-96C/200-205F.
-- Variations: a caramel crown flipped warm, and a cocoa-orange marble.
+- Variations: brown butter with toasted walnuts and cinnamon, and a
+  cocoa-orange marble swirled through a third of the batter.
 - Tips cover weighing the roasted flesh, creaming for trapped air, and
   wrapping overnight so the roasted banana flavour deepens.
 
