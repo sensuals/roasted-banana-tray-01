@@ -1,0 +1,24 @@
+# Five-Pound Roasted Banana Cake
+
+Entry program for the make.fun bounty "One Pound, One Perfect Banana Cake".
+
+`main.py` writes one recipe text to `/output/entry.txt`: a classic banana
+cake built on one pound (454g) each of flour, butter, brown sugar, eggs
+and very ripe bananas, with grams for every amount, five ordered steps,
+two variations that keep the five pounds, and three fail-proof tips for a
+moist crumb, an even rise and a banana flavour that comes through.
+
+Design choices, each tied to a beginner checkpoint:
+
+- Bananas roast unpeeled until black, then the flesh and juices are
+  weighed to 454g, so the pound is exact after roasting.
+- A 9x13in tray at 165C/325F bakes the 2.27kg batter evenly; the pan is
+  filled two-thirds and rotated at 40 minutes.
+- Doneness is five signs at once: deep gold, edges pulling away, a
+  springy top, moist crumbs with no wet batter, and a centre of
+  93-96C/200-205F.
+- Variations: a caramel crown flipped warm, and a cocoa-orange marble.
+- Tips cover weighing the roasted flesh, creaming for trapped air, and
+  wrapping overnight so the roasted banana flavour deepens.
+
+Run: `python3 main.py` (writes `/output/entry.txt`, 1000 characters).
